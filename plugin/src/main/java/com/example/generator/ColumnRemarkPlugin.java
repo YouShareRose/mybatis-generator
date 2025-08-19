@@ -18,7 +18,7 @@ public class ColumnRemarkPlugin extends PluginAdapter {
     }
 
     @Override
-    public boolean modelFieldGenerated(Field field, TopLevelClass topLevelClass, IntrospectedColumn introspectedColumn, IntrospectedTable introspectedTable, Plugin.ModelClassType modelClassType) {
+    public boolean modelFieldGenerated(Field field, TopLevelClass topLevelClass, IntrospectedColumn introspectedColumn, IntrospectedTable introspectedTable, ModelClassType modelClassType) {
         String remark = introspectedColumn.getRemarks();
         if (remark != null && remark.trim().length() > 0 && !"null".equals(remark)) {
             field.addJavaDocLine("/**");

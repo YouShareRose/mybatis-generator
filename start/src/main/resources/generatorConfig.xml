@@ -6,7 +6,7 @@
     <!-- JDBC 配置 -->
     <context id="MySQLContext" targetRuntime="MyBatis3Simple">
 
-<!--        <plugin type="com.example.generate.ColumnRemarkPlugin"></plugin>-->
+<!--        <plugin type="com.example.generator.ColumnRemarkPlugin"></plugin>-->
         <!-- 启用注释生成器 -->
         <commentGenerator>
             <property name="suppressAllComments" value="true"/>
@@ -22,7 +22,7 @@
 
 
         <!-- 生成简洁的 Java 模型 -->
-        <javaModelGenerator targetPackage="com.example.model" targetProject="src/main/java">
+        <javaModelGenerator targetPackage="com.bestpay.fincore.cif.dataprocess.dao.dataobject" targetProject="src/main/java">
             <property name="enableSubPackages" value="true"/>
             <property name="trimStrings" value="true"/>
             <!-- 禁用 Example 类生成 -->
@@ -41,7 +41,7 @@
 
         <!-- Mapper 接口生成配置 -->
         <javaClientGenerator type="XMLMAPPER"
-                             targetPackage="com.example.mapper"
+                             targetPackage="com.bestpay.fincore.cif.dataprocess.dao.mapper"
                              targetProject="src/main/java">
             <property name="enableSubPackages" value="true"/>
             <!-- 禁用 Example 类生成 -->
@@ -50,7 +50,7 @@
 
 
         <!-- 表配置 -->
-        <table tableName="cu_auth_cust_info_his" domainObjectName="CuAuthCustInfoDO">
+        <table tableName="cu_contact_mobile_his" domainObjectName="CuContractMobileDO">
             <!-- 只生成基本 CRUD -->
             <property name="insert" value="true"/>
             <property name="selectByPrimaryKey" value="true"/>
