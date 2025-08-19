@@ -6,7 +6,7 @@
 
     <groupId>com.example.generator</groupId>
     <artifactId>mybatis-generator</artifactId>
-    <version>1.0</version>
+    <version>1.2</version>
     <packaging>pom</packaging>
     <modules>
         <module>plugin</module>

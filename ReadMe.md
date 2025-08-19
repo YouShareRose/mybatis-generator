@@ -5,3 +5,4 @@
 运行插件 `mvn mybatis-generator:generate` 生成代码。
 
 - 2025-08-19 10:29:43 这个版本是可运行的
+- install 后再运行插件

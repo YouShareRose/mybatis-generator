@@ -1,12 +1,12 @@
 package com.example.generator;
 
-import java.util.List;
 import org.mybatis.generator.api.IntrospectedColumn;
 import org.mybatis.generator.api.IntrospectedTable;
-import org.mybatis.generator.api.Plugin;
 import org.mybatis.generator.api.PluginAdapter;
 import org.mybatis.generator.api.dom.java.Field;
 import org.mybatis.generator.api.dom.java.TopLevelClass;
+
+import java.util.List;
 
 public class ColumnRemarkPlugin extends PluginAdapter {
     public ColumnRemarkPlugin() {

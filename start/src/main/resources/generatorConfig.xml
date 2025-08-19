@@ -6,7 +6,7 @@
     <!-- JDBC 配置 -->
     <context id="MySQLContext" targetRuntime="MyBatis3Simple">
 
-<!--        <plugin type="com.example.generator.ColumnRemarkPlugin"></plugin>-->
+        <plugin type="com.example.generator.ColumnRemarkPlugin"></plugin>
         <!-- 启用注释生成器 -->
         <commentGenerator>
             <property name="suppressAllComments" value="true"/>
