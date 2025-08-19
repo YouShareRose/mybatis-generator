@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE generatorConfiguration PUBLIC "-//mybatis.org//DTD MyBatis Generator Configuration 1.0//EN"
+        "http://mybatis.org/dtd/mybatis-generator-config_1_0.dtd">
+<generatorConfiguration>
+
+    <!-- JDBC 配置 -->
+    <context id="MySQLContext" targetRuntime="MyBatis3Simple">
+
+<!--        <plugin type="com.example.generate.ColumnRemarkPlugin"></plugin>-->
+        <!-- 启用注释生成器 -->
+        <commentGenerator>
+            <property name="suppressAllComments" value="true"/>
+            <!-- 确保不生成 Example 相关注释 -->
+            <property name="suppressExampleClassGeneration" value="true"/>
+        </commentGenerator>
+
+        <jdbcConnection driverClass="com.mysql.cj.jdbc.Driver"
+                        connectionURL="jdbc:mysql://localhost:3306/peacock_note?characterEncoding=UTF-8&amp;useInformationSchema=true"
+                        userId="root"
+                        password="root">
+        </jdbcConnection>
+
+
+        <!-- 生成简洁的 Java 模型 -->
+        <javaModelGenerator targetPackage="com.example.model" targetProject="src/main/java">
+            <property name="enableSubPackages" value="true"/>
+            <property name="trimStrings" value="true"/>
+            <!-- 禁用 Example 类生成 -->
+            <!-- 不生成构造方法 -->
+            <property name="constructorBased" value="false"/>
+        </javaModelGenerator>
+
+
+        <!-- SQL 映射文件生成配置 -->
+        <sqlMapGenerator targetPackage="mapper" targetProject="src/main/resources">
+            <property name="enableSubPackages" value="true"/>
+            <!-- 禁用 Example 相关方法 -->
+            <property name="enableExampleMethods" value="false"/>
+        </sqlMapGenerator>
+
+
+        <!-- Mapper 接口生成配置 -->
+        <javaClientGenerator type="XMLMAPPER"
+                             targetPackage="com.example.mapper"
+                             targetProject="src/main/java">
+            <property name="enableSubPackages" value="true"/>
+            <!-- 禁用 Example 类生成 -->
+            <property name="exampleClass" value="false"/>
+        </javaClientGenerator>
+
+
+        <!-- 表配置 -->
+        <table tableName="cu_auth_cust_info_his" domainObjectName="CuAuthCustInfoDO">
+            <!-- 只生成基本 CRUD -->
+            <property name="insert" value="true"/>
+            <property name="selectByPrimaryKey" value="true"/>
+            <property name="updateByPrimaryKey" value="true"/>
+            <property name="deleteByPrimaryKey" value="true"/>
+
+            <!-- 禁用其他方法 -->
+            <property name="selectByExample" value="false"/>
+            <property name="updateByExample" value="false"/>
+            <property name="deleteByExample" value="false"/>
+            <property name="countByExample" value="false"/>
+
+            <!-- 主键配置 -->
+            <generatedKey column="id" sqlStatement="JDBC" identity="true"/>
+
+        </table>
+        <!-- 添加更多表... -->
+    </context>
+
+</generatorConfiguration>
